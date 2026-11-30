@@ -20,3 +20,7 @@ Projects will be added as they are completed.
 Tavia Owens
 Computer Information Systems Student  
 California State University, Los Angeles
+
+## Student: Tavia Owens
+Course: Web & Multimedia Development
+Environment: Windows 11 (Git Bash)
